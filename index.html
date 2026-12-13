@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#294b35">
+  <meta name="description" content="Livada lui Cornel – fructe proaspete, gem, magiun, compot și servicii de plantare pomi fructiferi. Din Rusenii Vechi, Holboca, județul Iași. Livrări locale.">
+  <title>Livada lui Cornel | Bunătăți din livadă</title>
+  <style>
+    :root{--green:#294b35;--green2:#426b48;--cream:#f7f3e8;--paper:#fffdf7;--gold:#d8a84e;--ink:#243328;--muted:#667267;--line:#e6e2d6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}a{color:inherit}.sans{font-family:Arial,Helvetica,sans-serif}.wrap{width:min(1120px,92%);margin:auto}
+    .topbar{background:var(--green);color:#f9f4e8;font:13px Arial,sans-serif;padding:10px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:44px;height:44px;border-radius:50%;background:#e8eddf;display:grid;place-items:center;font-size:25px}.brand strong{display:block;color:var(--green);font-size:21px}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:2px;color:#8a7954;text-transform:uppercase;margin-top:3px}.links{display:flex;gap:24px;align-items:center;font:14px Arial,sans-serif}.links a{text-decoration:none}.links a:hover{color:var(--green2)}.navcta{background:var(--green);color:white!important;padding:12px 17px;border-radius:30px}
+    .hero{background:linear-gradient(110deg,rgba(24,52,34,.91),rgba(35,67,43,.68)),radial-gradient(ellipse at 75% 20%,#b4bd83 0,transparent 35%),linear-gradient(135deg,#788d5c,#334f39);color:#fff;padding:92px 0 86px;position:relative;overflow:hidden}.hero:after{content:'✦';position:absolute;right:8%;top:12%;font-size:170px;color:#ffffff12}.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#e5c77e}.hero h1{font-size:clamp(43px,7vw,76px);line-height:1.02;max-width:720px;margin:18px 0}.hero p{font:17px/1.7 Arial,sans-serif;color:#f0f1e8;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:14px 21px;border-radius:30px;font: bold 14px Arial,sans-serif;transition:.2s}.btn.gold{background:var(--gold);color:#253728}.btn.outline{border:1px solid #ffffff99;color:white}.btn:hover{transform:translateY(-2px)}
+    .intro{padding:68px 0 45px;text-align:center}.intro h2,.sectionhead h2{font-size:clamp(30px,4vw,43px);color:var(--green);margin:10px 0}.intro p{font:16px/1.8 Arial,sans-serif;color:var(--muted);max-width:700px;margin:12px auto}.kicker{font:11px Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#9b7839}
+    .products{padding:24px 0 76px}.sectionhead{text-align:center;margin-bottom:32px}.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 7px 22px #263b2510}.cardtop{height:170px;display:grid;place-items:center;font-size:62px;background:#fffdf7;padding:8px}.card:nth-child(2) .cardtop{background:linear-gradient(145deg,#f1dfcf,#f7eddf)}.card:nth-child(3) .cardtop{background:linear-gradient(145deg,#e7d8c6,#f3e8d6)}.card:nth-child(4) .cardtop{background:linear-gradient(145deg,#f0d9d2,#f8ebdf)}.card:nth-child(5) .cardtop{background:linear-gradient(145deg,#dce8d9,#eef0df)}.cardtop img{width:100%;height:100%;object-fit:contain;object-position:center;display:block;background:#fffdf7}.gallery{padding:70px 0;background:#fffdf7}.gallerygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.gallerygrid a{display:block;overflow:hidden;border-radius:14px;background:#e9eddf;aspect-ratio:4/3}.gallerygrid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}.gallerygrid a:hover img{transform:scale(1.05)}.gallerynote{font:14px/1.7 Arial,sans-serif;color:var(--muted);text-align:center;max-width:680px;margin:12px auto 28px}.cardbody{padding:18px}.card h3{margin:0 0 8px;color:#183d27;font-size:21px}.card p{color:#34483a}.card p{margin:0;color:var(--muted);font:13px/1.6 Arial,sans-serif}
+
+    .musicbar{background:#e9eddf;padding:18px 0;border-top:1px solid var(--line)}.musicinner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.musicinner strong{color:var(--green);font: bold 15px Arial,sans-serif}.musicinner p{margin:4px 0 0;color:#526253;font:13px Arial,sans-serif}.musicbutton{border:0;border-radius:28px;padding:12px 19px;background:var(--green);color:white;font:bold 14px Arial,sans-serif;cursor:pointer}.musicplayer{width:100%;max-width:560px}.musicplayer iframe{width:100%;height:90px;border:0;border-radius:12px}
+    .feature{background:#e9eddf;padding:70px 0}.featuregrid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.orchard-art{min-height:340px;border-radius:22px;background:radial-gradient(circle at 25% 35%,#9fb77c 0 7%,transparent 7.5%),radial-gradient(circle at 47% 25%,#76975c 0 10%,transparent 10.5%),radial-gradient(circle at 72% 38%,#a9bd7d 0 9%,transparent 9.5%),linear-gradient(160deg,#d9e3c9,#a9bd91 55%,#788d5c);position:relative;overflow:hidden;display:grid;place-items:center}.orchard-art:after{content:'🌳  🌳  🌳';position:absolute;bottom:35px;font-size:56px;letter-spacing:10px;filter:drop-shadow(0 8px 4px #31462c44)}.orchard-art span{font-size:64px;z-index:1;transform:translateY(-30px)}.feature h2{font-size:clamp(30px,4vw,43px);color:var(--green);margin:12px 0}.feature p{font:15px/1.8 Arial,sans-serif;color:#58665a}.checks{list-style:none;padding:0;font:14px/2 Arial,sans-serif}.checks li:before{content:'✓';color:var(--green2);font-weight:bold;margin-right:10px}
+    .planting{padding:72px 0;text-align:center}.plantingbox{background:var(--green);color:white;border-radius:22px;padding:45px 28px}.plantingbox h2{font-size:clamp(30px,4vw,42px);margin:10px 0}.plantingbox p{font:15px/1.8 Arial,sans-serif;color:#e3eadf;max-width:700px;margin:12px auto 24px}
+    .contact{padding:20px 0 78px}.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contactcard{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px}.contactcard h3{font-size:25px;color:var(--green);margin:0 0 18px}.contactline{font:15px/1.8 Arial,sans-serif;margin:12px 0;color:var(--muted)}.contactline strong{color:var(--ink)}.contactbuttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.contactbuttons .btn{font-size:13px}.btn.green{background:var(--green);color:white}.btn.light{background:#e9eddf;color:var(--green)}
+    footer{background:#203c2a;color:#e9eee5;padding:27px 0;font:12px Arial,sans-serif}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.floatwa{position:fixed;right:18px;bottom:18px;background:#1f9d59;color:white;text-decoration:none;border-radius:50px;padding:14px 18px;font:bold 14px Arial,sans-serif;box-shadow:0 5px 18px #0003;z-index:8}
+    @media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.gallerygrid{grid-template-columns:repeat(2,1fr)}.featuregrid{grid-template-columns:1fr}.orchard-art{min-height:250px}.links{gap:12px}.links a:not(.navcta){display:none}}
+    @media(max-width:520px){.cardtop{height:135px}.hero{padding:70px 0}.hero p{font-size:15px}.cards{gap:10px}.cardtop{height:115px;font-size:48px}.cardbody{padding:14px}.card h3{font-size:18px}.contactgrid{grid-template-columns:1fr}.intro{padding:52px 0 30px}.plantingbox{padding:35px 20px}.topbar .wrap{justify-content:center;text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>📍 Rusenii Vechi · Holboca · Iași</span><span>Produse din livadă · Livrări locale</span></div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#acasa"><span class="mark">🍃</span><span><strong>Livada lui Cornel</strong><small>Din livadă, cu drag</small></span></a>
+    <nav class="links"><a href="#produse">Produse</a><a href="#galerie">Galerie</a><a href="#despre">Despre noi</a><a href="#plantari">Plantări</a><a class="navcta" href="#contact">Contact</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="acasa"><div class="wrap">
+      <div class="eyebrow">Bunătăți din inima livezii</div>
+      <h1>Gustul bun începe<br>din natură.</h1>
+      <p>Fructe proaspete, gemuri, magiun și compoturi pregătite cu grijă. Iar dacă visezi la propria livadă, te ajutăm și cu plantarea pomilor fructiferi.</p>
+      <div class="actions"><a class="btn gold" href="https://wa.me/40749830125?text=Bun%C4%83%20ziua%21%20Doresc%20detalii%20despre%20produsele%20Livada%20lui%20Cornel." target="_blank" rel="noopener">Comandă pe WhatsApp</a><a class="btn outline" href="#produse">Descoperă produsele</a></div>
+    </div></section>
+    <section class="intro"><div class="wrap"><div class="kicker">Bine ai venit!</div><h2>Din livada noastră, pentru casa ta</h2><p>La Livada lui Cornel găsești produse inspirate de gustul autentic al fructelor și servicii pentru cei care vor să planteze pomi și să-și crească propria livadă.</p></div></section>
+    <section class="products" id="produse"><div class="wrap"><div class="sectionhead"><div class="kicker">Ce găsești la noi</div><h2>Produsele și serviciile noastre</h2></div>
+      <div class="cards">
+        <article class="card"><div class="cardtop"><img src="https://i.ibb.co/whyfqtTM/IMG-4290.jpg" alt="Prune proaspete din livadă"></div><div class="cardbody"><h3>Fructe proaspete</h3><p>Fructe de sezon, culese cu grijă și pregătite pentru tine.</p></div></article>
+        <article class="card"><div class="cardtop"><img src="https://i.ibb.co/v6Dk42mS/IMG-4285.jpg" alt="Dulceață de cireșe în borcane"></div><div class="cardbody"><h3>Gemuri</h3><p>Bunătăți dulci, potrivite pentru micul dejun și momentele în familie.</p></div></article>
+        <article class="card"><div class="cardtop"><img src="https://i.ibb.co/hF1W0Kdf/IMG-4287.jpg" alt="Magiun de prune Livada lui Cornel"></div><div class="cardbody"><h3>Magiun</h3><p>Gustul tradițional al fructelor, numai bun de savurat.</p></div></article>
+        <article class="card"><div class="cardtop"><img src="https://i.ibb.co/cSvphBb7/IMG-4286.jpg" alt="Compot de cireșe în borcane"></div><div class="cardbody"><h3>Compoturi</h3><p>Fructe păstrate în borcan pentru zilele în care vrei ceva bun.</p></div></article>
+        <article class="card"><div class="cardtop"><img src="https://i.ibb.co/B26cLndL/IMG-4291.jpg" alt="Plantare pom fructifer în livadă"></div><div class="cardbody"><h3>Plantări de pomi</h3><p>Te ajutăm să pornești sau să îngrijești proiectul propriei livezi.</p></div></article>
+      </div>
+    </div></section>
+
+    <section class="gallery" id="galerie"><div class="wrap"><div class="sectionhead"><div class="kicker">Din livada noastră</div><h2>Galerie foto</h2><p class="gallerynote">Câteva imagini cu fructele, bunătățile pregătite în borcane și activitatea din Livada lui Cornel.</p></div><div class="gallerygrid">
+      <a href="https://i.ibb.co/MyYtD87R/IMG-4290.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/MyYtD87R/IMG-4290.png" alt="Prune proaspăt culese"></a>
+      <a href="https://i.ibb.co/XfWrdTvF/IMG-4289.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/XfWrdTvF/IMG-4289.png" alt="Produse naturale din livadă și livrare"></a>
+      <a href="https://i.ibb.co/kgzpthvh/IMG-4288.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/kgzpthvh/IMG-4288.png" alt="Suc natural de mere și gutui"></a>
+      <a href="https://i.ibb.co/21qJghVd/IMG-4287.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/21qJghVd/IMG-4287.png" alt="Magiun de prune"></a>
+      <a href="https://i.ibb.co/NdYH88wy/IMG-4286.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/NdYH88wy/IMG-4286.png" alt="Compot de cireșe"></a>
+      <a href="https://i.ibb.co/WWYmXKkR/IMG-4285.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/WWYmXKkR/IMG-4285.png" alt="Dulceață de cireșe"></a>
+      <a href="https://i.ibb.co/gMwdW4zj/IMG-4284.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/gMwdW4zj/IMG-4284.png" alt="Dulceață de pere"></a>
+      <a href="https://i.ibb.co/p98fdTC/IMG-4283.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/p98fdTC/IMG-4283.png" alt="Mere proaspete din livadă"></a>
+      <a href="https://i.ibb.co/kgs6Sj0V/IMG-4282.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/kgs6Sj0V/IMG-4282.png" alt="Raft cu produse Livada lui Cornel"></a>
+      <a href="https://i.ibb.co/FCDTS0G/IMG-4291.png" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ibb.co/FCDTS0G/IMG-4291.png" alt="Plantare pom fructifer"></a>
+    </div></div></section>
+    <section class="feature" id="despre"><div class="wrap featuregrid"><div class="orchard-art" aria-label="Ilustrație decorativă cu livadă"><span>🍎</span></div><div><div class="kicker">Povestea noastră</div><h2>Cu rădăcini în Rusenii Vechi</h2><p>Livada lui Cornel este locul în care pasiunea pentru pomi și fructe se întâlnește cu bucuria de a împărtăși produse bune cu oamenii din jur.</p><ul class="checks"><li>Produse din livadă și preparate din fructe</li><li>Contact direct cu producătorul</li><li>Livrări în satele din apropierea Iașiului pentru comenzi de fructe de peste 40 kg</li></ul></div></div></section>
+    <section class="planting" id="plantari"><div class="wrap"><div class="plantingbox"><div class="eyebrow">Crește-ți propria livadă</div><h2>Plantăm astăzi pentru roadele de mâine.</h2><p>Ai nevoie de pomi fructiferi plantați la tine acasă sau pe terenul tău? Contactează-ne pentru detalii despre serviciile de plantare.</p><a class="btn gold" href="https://wa.me/40749830125?text=Bun%C4%83%20ziua%21%20Doresc%20detalii%20despre%20plantarea%20pomilor%20fructiferi." target="_blank" rel="noopener">Întreabă despre plantări</a></div></div></section>
+    <section class="contact" id="contact"><div class="wrap"><div class="sectionhead"><div class="kicker">Suntem aici pentru tine</div><h2>Ia legătura cu noi</h2></div><div class="contactgrid">
+      <div class="contactcard"><h3>Contact direct</h3><div class="contactline">📞 <strong>Telefon / WhatsApp</strong><br><a href="tel:+40749830125">+40 749 830 125</a></div><div class="contactline">📍 <strong>Locație</strong><br>Rusenii Vechi, comuna Holboca,<br>județul Iași</div><div class="contactline">🚚 <strong>Livrare</strong><br>În satele din apropierea Iașiului livrăm fructe doar pentru comenzi de peste 40 kg. Pentru alte detalii, contactează-ne.</div><div class="contactbuttons"><a class="btn green" href="https://wa.me/40749830125" target="_blank" rel="noopener">Deschide WhatsApp</a><a class="btn light" href="tel:+40749830125">Sună acum</a></div></div>
+      <div class="contactcard"><h3>Urmărește-ne pe Facebook</h3><p class="contactline">Descoperă noutățile din livadă, produsele disponibile și informațiile despre sezon.</p><div class="contactbuttons"><a class="btn green" href="https://www.facebook.com/share/1EH61tV6Lu/?mibextid=wwXIfr" target="_blank" rel="noopener">Vizitează pagina Facebook</a></div><p class="contactline" style="margin-top:24px">Pentru comenzi, stocuri și prețuri, cel mai simplu este să ne scrii sau să ne suni.</p></div>
+    </div></div></section>
+  </main>
+
+    <section class="musicbar" aria-label="Muzică de fundal"><div class="wrap musicinner"><div><strong>🎵 Muzică pentru vizita ta</strong><p>Apasă pentru a porni melodia.</p></div><button class="musicbutton" id="musicButton" type="button">▶ Pornește muzica</button><div id="musicPlayer" class="musicplayer" hidden></div></div></section>
+  <footer><div class="wrap foot"><span>© <span id="year">2026</span> Livada lui Cornel. Toate drepturile rezervate.</span><span>Rusenii Vechi · Holboca · Iași</span></div></footer>
+  <a class="floatwa" href="https://wa.me/40749830125" target="_blank" rel="noopener" aria-label="Scrie-ne pe WhatsApp">☏ WhatsApp</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('musicButton').addEventListener('click',function(){
+      const player=document.getElementById('musicPlayer');
+      if(!player.querySelector('iframe')){
+        const frame=document.createElement('iframe');
+        frame.src='https://www.youtube-nocookie.com/embed/f8u6riOK3Qk?autoplay=1&playsinline=1&rel=0';
+        frame.title='Melodie pentru Livada lui Cornel';
+        frame.allow='autoplay; encrypted-media; picture-in-picture';
+        frame.allowFullscreen=true;
+        player.appendChild(frame);
+      }
+      player.hidden=false;
+      this.textContent='♫ Melodia este pornită';
+    });</script>
+</body>
+</html>
